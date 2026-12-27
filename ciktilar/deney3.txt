@@ -1,0 +1,120 @@
+[     1 ms] [CONFIG] Calisma suresi: 60 sn
+[     2 ms] [CONFIG] Tampon A: kapasite 5
+[     2 ms] [CONFIG] Tampon B: kapasite 5
+[     2 ms] [CONFIG] Uretici  P1: A tamponuna uretir, aralik 10 ms
+[     2 ms] [CONFIG] Uretici  P2: A tamponuna uretir, aralik 10 ms
+[     2 ms] [CONFIG] Uretici  P3: B tamponuna uretir, aralik 10 ms
+[     2 ms] [CONFIG] Uretici  P4: B tamponuna uretir, aralik 10 ms
+[     2 ms] [CONFIG] Tuketici C1: A tamponundan tuketir, B tamponuna uretir, sure 10 ms
+[     2 ms] [CONFIG] Tuketici C2: A tamponundan tuketir, B tamponuna uretir, sure 10 ms
+[     2 ms] [CONFIG] Tuketici C3: B tamponundan tuketir, A tamponuna uretir, sure 10 ms
+[     2 ms] [CONFIG] Tuketici C4: B tamponundan tuketir, A tamponuna uretir, sure 10 ms
+[     4 ms] [CONFIG] Tuketici C5: A tamponundan tuketir, sure 10 ms
+[     4 ms] [SISTEM] basliyor: 2 tampon, 4 uretici, 5 tuketici, sure 60 sn
+[     8 ms] [C1] A kilidini aldi
+[     9 ms] [C1] A bos, bekliyor (kilit birakilacak)
+[     9 ms] [C2] A kilidini aldi
+[     9 ms] [C2] A bos, bekliyor (kilit birakilacak)
+[     9 ms] [C3] B kilidini aldi
+[     9 ms] [C3] B bos, bekliyor (kilit birakilacak)
+[     9 ms] [C4] B kilidini aldi
+[     9 ms] [C4] B bos, bekliyor (kilit birakilacak)
+[     9 ms] [C5] A kilidini aldi
+[     9 ms] [C5] A bos, bekliyor (kilit birakilacak)
+[    19 ms] [P2] A kilidini aldi
+[    19 ms] [P2] A kilidini birakti
+[    19 ms] [P2] A tamponuna 0 eklendi (doluluk: 1)
+[    19 ms] [P1] A kilidini aldi
+[    19 ms] [P1] A kilidini birakti
+[    19 ms] [P1] A tamponuna 0 eklendi (doluluk: 2)
+[    19 ms] [C1] A icin uyandi (kilit geri alindi)
+[    19 ms] [C1] A kilidini birakti
+[    19 ms] [P3] B kilidini aldi
+[    19 ms] [P3] B kilidini birakti
+[    19 ms] [P3] B tamponuna 0 eklendi (doluluk: 1)
+[    19 ms] [P4] B kilidini aldi
+[    19 ms] [C2] A icin uyandi (kilit geri alindi)
+[    20 ms] [C2] A kilidini birakti
+[    20 ms] [C2] A tamponundan 0 alindi (doluluk: 0)
+[    19 ms] [C1] A tamponundan 0 alindi (doluluk: 1)
+[    19 ms] [P4] B kilidini birakti
+[    20 ms] [P4] B tamponuna 0 eklendi (doluluk: 2)
+[    20 ms] [C3] B icin uyandi (kilit geri alindi)
+[    20 ms] [C3] B kilidini birakti
+[    20 ms] [C3] B tamponundan 0 alindi (doluluk: 1)
+[    20 ms] [C4] B icin uyandi (kilit geri alindi)
+[    20 ms] [C4] B kilidini birakti
+[    20 ms] [C4] B tamponundan 0 alindi (doluluk: 0)
+[    30 ms] [P1] A kilidini aldi
+[    30 ms] [P3] B kilidini aldi
+[    30 ms] [P3] B kilidini birakti
+[    30 ms] [P3] B tamponuna 1 eklendi (doluluk: 1)
+[    30 ms] [P1] A kilidini birakti
+[    30 ms] [P1] A tamponuna 1 eklendi (doluluk: 1)
+[    30 ms] [P2] A kilidini aldi
+[    30 ms] [P2] A kilidini birakti
+[    30 ms] [P2] A tamponuna 1 eklendi (doluluk: 2)
+[    30 ms] [C5] A icin uyandi (kilit geri alindi)
+[    30 ms] [C5] A kilidini birakti
+[    30 ms] [C5] A tamponundan 1 alindi (doluluk: 1)
+[    31 ms] [C3] B kilidini aldi
+[    31 ms] [C1] A kilidini aldi
+[   411 ms] [DEADLOCK] *** KILITLENME TESPIT EDILDI (#1): 9 is parcacigi bloke ***
+[   411 ms] [DEADLOCK]   bloke: P1   bekledigi: A kilidi   tuttugu kilitler: -
+[   411 ms] [DEADLOCK]   bloke: P2   bekledigi: A kilidi   tuttugu kilitler: -
+[   411 ms] [DEADLOCK]   bloke: P3   bekledigi: B kilidi   tuttugu kilitler: -
+[   411 ms] [DEADLOCK]   bloke: P4   bekledigi: B kilidi   tuttugu kilitler: -
+[   411 ms] [DEADLOCK]   bloke: C1   bekledigi: B kilidi   tuttugu kilitler: A 
+[   411 ms] [DEADLOCK]   bloke: C2   bekledigi: A kilidi   tuttugu kilitler: -
+[   411 ms] [DEADLOCK]   bloke: C3   bekledigi: A kilidi   tuttugu kilitler: B 
+[   411 ms] [DEADLOCK]   bloke: C4   bekledigi: B kilidi   tuttugu kilitler: -
+[   411 ms] [DEADLOCK]   bloke: C5   bekledigi: A kilidi   tuttugu kilitler: -
+[   412 ms] [DEADLOCK]   dongusel bekleme: C1 -(B kilidi)-> C3 -(A kilidi)-> C1
+[   412 ms] [DEADLOCK]   kaynak cekismesi: A kilidini tutan: C1 | bekleyen -> kilit: 5, dolu: 0, bos: 0
+[   412 ms] [DEADLOCK]   kaynak cekismesi: B kilidini tutan: C3 | bekleyen -> kilit: 4, dolu: 0, bos: 0
+[ 60075 ms] [SISTEM] sure doldu, tamponlar kapatiliyor
+[ 60077 ms] [C3] B kilidini birakti
+[ 60077 ms] [C2] durdu (tuketilen: 1, uretilen: 0)
+[ 60077 ms] [C4] durdu (tuketilen: 1, uretilen: 0)
+[ 60077 ms] [C1] A kilidini birakti
+[ 60078 ms] [C1] durdu (tuketilen: 1, uretilen: 0)
+[ 60077 ms] [P4] B kilidini aldi
+[ 60078 ms] [P4] B kilidini birakti
+[ 60078 ms] [P4] durdu (toplam 1 uretim)
+[ 60077 ms] [C3] durdu (tuketilen: 1, uretilen: 0)
+[ 60078 ms] [P3] B kilidini aldi
+[ 60078 ms] [P3] B kilidini birakti
+[ 60078 ms] [P3] durdu (toplam 2 uretim)
+[ 60078 ms] [P2] A kilidini aldi
+[ 60078 ms] [P2] A kilidini birakti
+[ 60078 ms] [P2] durdu (toplam 2 uretim)
+[ 60078 ms] [C5] A kilidini aldi
+[ 60078 ms] [C5] A kilidini birakti
+[ 60078 ms] [C5] A tamponundan 1 alindi (doluluk: 0)
+[ 60078 ms] [P1] A kilidini aldi
+[ 60078 ms] [P1] A kilidini birakti
+[ 60078 ms] [P1] durdu (toplam 2 uretim)
+[ 60088 ms] [C5] A kilidini aldi
+[ 60088 ms] [C5] A kilidini birakti
+[ 60088 ms] [C5] durdu (tuketilen: 2, uretilen: 0)
+[ 60089 ms] [SISTEM] tum is parcaciklari sonlandi
+[ 60089 ms] [OZET] ---------- IS PARCACIGI OZETI ----------
+[ 60089 ms] [OZET] P1   uretilen:      2   bloke: 60037 ms
+[ 60089 ms] [OZET] P2   uretilen:      2   bloke: 60037 ms
+[ 60089 ms] [OZET] P3   uretilen:      2   bloke: 60037 ms
+[ 60089 ms] [OZET] P4   uretilen:      1   bloke: 60048 ms
+[ 60089 ms] [OZET] C1   tuketilen:     1   uretilen:     0   bloke: 60058 ms
+[ 60089 ms] [OZET] C2   tuketilen:     1   uretilen:     0   bloke: 60057 ms
+[ 60089 ms] [OZET] C3   tuketilen:     1   uretilen:     0   bloke: 60057 ms
+[ 60089 ms] [OZET] C4   tuketilen:     1   uretilen:     0   bloke: 60057 ms
+[ 60089 ms] [OZET] C5   tuketilen:     2   uretilen:     0   bloke: 60058 ms
+[ 60089 ms] [OLCUM] ---------- PERFORMANS OLCUMLERI ----------
+[ 60089 ms] [OLCUM] Gecen sure            : 60.09 sn
+[ 60089 ms] [OLCUM] Verim (tuketim)       : 0.1 eleman/sn  (toplam 6)
+[ 60089 ms] [OLCUM] Verim (ekleme)        : 0.1 eleman/sn  (toplam 7)
+[ 60089 ms] [OLCUM] Ort. kuyruk bekleme   : 10008.50 ms (elemanin tamponda kalma suresi)
+[ 60089 ms] [OLCUM] Ort. bloke (uretici)  : 34308.43 ms / islem
+[ 60089 ms] [OLCUM] Ort. bloke (tuketici) : 50047.83 ms / islem
+[ 60089 ms] [OLCUM] Toplam bloke sure     : 540446 ms (tum is parcaciklari)
+[ 60089 ms] [OLCUM] CPU kullanimi         : %1.4 (tek cekirdege gore)
+[ 60089 ms] [OLCUM] Kilitlenme            : 1 adet (dakikada 1.0)
