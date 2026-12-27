@@ -1,3 +1,4 @@
+Deadlock26
 # Üretici–Tüketici Sistemi ve Kilitlenme Tespiti
 
 İşletim Sistemleri dönem projesi — Sakarya Üniversitesi, 2026-2027 Güz
